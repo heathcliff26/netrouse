@@ -1,5 +1,17 @@
 # Changelog
 
+Version v0.9.6
+--------------------
+Released: 2026-12-13
+
+🐛 Bug Fixes:
+- *(deps)* Update gomod
+
+⚙️ Miscellaneous Tasks:
+- Synced file(s) with heathcliff26/ci
+- *(container)* Update image docker.io/library/golang to v1.27.5
+- *(builder)* Update image go-fyne-ci to v202612101807
+
 Version v0.9.5
 --------------------
 Released: 2026-11-13
@@ -24,6 +36,7 @@ Released: 2026-11-13
 - *(ci)* Remove gemfury job
 - *(container)* Update image docker.io/library/golang to v1.27.4
 - *(builder)* Update image go-fyne-ci to v202611121610
+- *(release)* Update changelog for v0.9.5
 
 Version v0.9.4
 --------------------
